@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Lance Edward Dela Rosa</title>
+<meta name="claude:search" content="A personal portfolio of an IT student who builds Android and web apps. Visitors triage sample security alerts on the first screen, then scroll through full-width colour bands, one per project, with phone screenshots and links to code and live apps.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="IT student at Batangas State University – Alangilan. Android and web apps for security practice, internships, campus food and training.">
+<meta name="theme-color" content="#ffd23f">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lance Edward Dela Rosa">
+<meta property="og:description" content="Android and web apps for security practice, internships, campus food and training.">
+<meta property="og:url" content="https://asoraledecnal.github.io/portfolio/">
+<meta property="og:image" content="https://asoraledecnal.github.io/portfolio/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+
+<div class="band hero">
+  <header class="wrap top">
+    <a class="me" href="#">Lance Dela Rosa</a>
+    <nav aria-label="Main">
+      <a href="#projects">Projects</a>
+      <a href="#tools">Tools</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main class="wrap intro">
+    <div class="hello">
+      <h1>Lance Edward Dela&nbsp;Rosa</h1>
+      <p class="lead">I’m an IT student at Batangas State University – Alangilan. I build Android and web apps for problems I see around me: finding an internship, getting lunch in a 15-minute break, learning to read security alerts.</p>
+      <p class="links">
+        <a class="btn" href="#projects">See the projects</a>
+        <a class="btn line" href="https://github.com/asoraledecnal">GitHub</a>
+      </p>
+    </div>
+
+    <section class="queue" id="queue" aria-labelledby="alert-title">
+      <article class="alert">
+        <p class="meta"><strong id="alert-level">Level 10</strong> <span id="alert-where">db-02 at 09:05, rule 5763</span></p>
+        <h2 id="alert-title" tabindex="-1">sshd: brute force trying to get access to the system</h2>
+        <pre id="alert-log" tabindex="0" aria-label="Log">sshd[4410]: Failed password for backup from 10.0.5.12 port 51820 ssh2
+(1 attempt every 60 seconds since 09:00 yesterday)</pre>
+        <p id="alert-context">10.0.5.12 is the backup server. The backup account password was changed yesterday at 08:55 under an approved ticket. The job on the backup server was not updated.</p>
+        <div id="ask">
+          <p class="q">Is this a real threat?</p>
+          <div class="pick">
+            <button type="button" id="yes">Real threat</button>
+            <button type="button" id="no">Not a threat</button>
+          </div>
+        </div>
+        <div id="answer" role="status"></div>
+        <button type="button" id="next" hidden>Next alert</button>
+      </article>
+      <p class="from">Made-up alerts from <a href="#soc-drill">SOC Drill</a>, one of my apps.</p>
+    </section>
+  </main>
+</div>
+
+<div id="projects">
+
+<section class="band soc" id="soc-drill">
+  <div class="wrap split">
+    <div>
+      <h2>SOC Drill</h2>
+      <p class="lead">Practice the first job in a security team: read an alert, decide if it is real, and choose what to do next.</p>
+      <p>Each drill asks for the verdict, the severity, the MITRE ATT&amp;CK technique and the next step. Missed items come back first. Right answers return after 1, 3, 7, 14, then 30 days. Progress stays on the device.</p>
+      <dl class="facts">
+        <div><dt>alert drills</dt><dd>20</dd></div>
+        <div><dt>quiz questions</dt><dd>40</dd></div>
+      </dl>
+      <p class="note">Flutter, for Android and the web. Test version.</p>
+      <p class="links">
+        <a class="btn" href="https://asoraledecnal.github.io/soc-drill/">Open the app</a>
+        <a class="btn line" href="https://github.com/asoraledecnal/soc-drill">Code</a>
+      </p>
+    </div>
+    <div class="phones">
+      <img src="assets/img/soc-study.webp" width="353" height="760" loading="lazy" alt="SOC Drill study screen with six topics to practice">
+      <img src="assets/img/soc-triage.webp" width="353" height="760" loading="lazy" alt="A SQL injection alert with its log, context and the question: is this a real threat?">
+      <img src="assets/img/soc-progress.webp" width="353" height="760" loading="lazy" alt="Progress by skill, weakest first">
+    </div>
+  </div>
+</section>
+
+<section class="band dorm" id="dorm-finder">
+  <div class="wrap split flip">
+    <div>
+      <h2>Dorm &amp; Internship Finder</h2>
+      <p class="lead">Find a company to ask about an internship, then a dorm near it, anywhere in the Philippines.</p>
+      <p>It compares dorms by real monthly cost: rent, water, electricity, Wi-Fi and fare together. Search works offline and there is no account. The list comes from OpenStreetMap, so it has no prices yet and some dorms are missing. The app says so.</p>
+      <dl class="facts">
+        <div><dt>companies and agencies</dt><dd>9,031</dd></div>
+        <div><dt>dorms and boarding houses</dt><dd>760</dd></div>
+      </dl>
+      <p class="note">Flutter and SQLite, for Android and the web. Test version.</p>
+      <p class="links">
+        <a class="btn" href="https://asoraledecnal.github.io/dorm-finder/">Open the app</a>
+        <a class="btn line" href="https://github.com/asoraledecnal/dorm-finder">Code</a>
+      </p>
+    </div>
+    <div class="phones">
+      <img src="assets/img/dorm-internships.webp" width="500" height="1026" loading="lazy" alt="42 IT and telecom companies within 5 km of Makati">
+      <img src="assets/img/dorm-company.webp" width="500" height="1026" loading="lazy" alt="A company page with a button to find dorms near it">
+      <img src="assets/img/dorm-dorms.webp" width="500" height="1026" loading="lazy" alt="Dorms near the company, nearest first">
+    </div>
+  </div>
+</section>
+
+<section class="band bite" id="quickbite">
+  <div class="wrap split">
+    <div>
+      <h2>QuickBite</h2>
+      <p class="lead">Order canteen food before the break starts. Pick it up on time.</p>
+      <p>Students and staff see what each stall has, order ahead and choose a pickup time. Stalls see the orders early, so they cook the right amount. I lead the team of six behind it, PreBite Solutions, for our Technopreneurship course.</p>
+      <dl class="facts">
+        <div><dt>go to the canteen without knowing what is available</dt><dd>81%</dd></div>
+        <div><dt>would use the app</dt><dd>70%</dd></div>
+      </dl>
+      <p class="note">From our survey of 48 people, 47 of them on campus. Flutter and Supabase, for Android. Working prototype; payment is a demo.</p>
+      <p class="links">
+        <a class="btn" href="https://github.com/asoraledecnal/quickbite-campus">Code and research</a>
+        <a class="btn line" href="https://github.com/asoraledecnal/quickbite-campus/releases">Android download</a>
+      </p>
+    </div>
+    <div class="phones two">
+      <img src="assets/img/quickbite-home.webp" width="500" height="1111" loading="lazy" alt="QuickBite home screen with four canteen stalls, sample data">
+      <img src="assets/img/quickbite-vendor.webp" width="500" height="1111" loading="lazy" alt="Stall view with orders grouped by pickup time and what to cook, sample data">
+    </div>
+  </div>
+</section>
+
+<section class="band gym" id="gym-log">
+  <div class="wrap split flip">
+    <div>
+      <h2>Gym Log</h2>
+      <p class="lead">My own training and food log. Everything stays on the phone.</p>
+      <p>The body figure lights up the muscles trained today. The app suggests the next weight and reps, and its coach gives advice on food, weight and missed muscles from the logs. No account, no ads, no server.</p>
+      <dl class="facts">
+        <div><dt>exercise guides, each with a common mistake</dt><dd>26</dd></div>
+      </dl>
+      <p class="note">Flutter, for Android 7 and later.</p>
+      <p class="links">
+        <a class="btn" href="https://github.com/asoraledecnal/gym-log/releases/latest">Android download</a>
+        <a class="btn line" href="https://github.com/asoraledecnal/gym-log">Code</a>
+      </p>
+    </div>
+    <div class="phones">
+      <img src="assets/img/gym-today.webp" width="360" height="740" loading="lazy" alt="Today screen with calories left and coach advice, sample data">
+      <img src="assets/img/gym-gym.webp" width="360" height="740" loading="lazy" alt="Body figure with trained muscles lit, and the next weight to lift">
+      <img src="assets/img/gym-food.webp" width="360" height="740" loading="lazy" alt="Meals and nutrients next to their goals, sample data">
+    </div>
+  </div>
+</section>
+
+<section class="band agents" id="agents">
+  <div class="wrap split">
+    <div>
+      <h2>Claude agents in n8n</h2>
+      <p class="lead">Seven AI agents plan a project, one job at a time. A person makes the decisions.</p>
+      <p>A second agent checks every document, and the first one fixes what fails, up to three tries. Nothing moves to code until someone approves the design. One workflow plans software, the other plans networks. The software one wrote the first plans for Dorm &amp; Internship Finder.</p>
+      <p class="note">n8n, Python and the Claude API. The software workflow has had one real run. The network workflow has only been tested with a simulated server.</p>
+      <p class="links">
+        <a class="btn" href="https://github.com/asoraledecnal/n8n-app-lifecycle">Code</a>
+        <a class="btn line" href="https://github.com/asoraledecnal/n8n-app-lifecycle/blob/main/docs/example-dorm-finder.md">Read the real run</a>
+      </p>
+    </div>
+    <a class="shot" href="assets/img/agents-software.webp"><img src="assets/img/agents-software.webp" width="1195" height="870" loading="lazy" alt="The software workflow in n8n: planning, requirements, design, development, testing, deployment and maintenance, with two steps where a person decides"></a>
+  </div>
+</section>
+
+<section class="band more">
+  <div class="wrap pair">
+    <article id="siem-companion">
+      <h2>SIEM Companion</h2>
+      <p>A read-only Android app for a Wazuh server. It shows high-level alerts beside an AI analysis of each one: risk, likely attack pattern and suggested actions. It can only search, so it cannot block or change anything.</p>
+      <p class="note">Flutter. Has a demo mode with sample data.</p>
+      <p class="links"><a class="btn line" href="https://github.com/asoraledecnal/siem-companion">Code</a></p>
+    </article>
+    <article id="vantage">
+      <h2>Vantage</h2>
+      <p>A web dashboard for checking a network: WHOIS, DNS records, IP location, ports and speed. Sign-in uses hashed passwords and one-time codes, and every tool is rate-limited. A team project for three courses.</p>
+      <p class="note">Python, Flask, PostgreSQL and Docker.</p>
+      <p class="links"><a class="btn line" href="https://github.com/asoraledecnal/vantage">Code</a></p>
+    </article>
+  </div>
+</section>
+</div>
+
+<section class="band tools" id="tools">
+  <div class="wrap">
+    <h2>What I use, and where</h2>
+    <dl class="uses">
+      <div><dt>Flutter and Dart</dt><dd><a href="#soc-drill">SOC Drill</a>, <a href="#dorm-finder">Dorm &amp; Internship Finder</a>, <a href="#quickbite">QuickBite</a>, <a href="#gym-log">Gym Log</a>, <a href="#siem-companion">SIEM Companion</a></dd></div>
+      <div><dt>Python</dt><dd><a href="#vantage">Vantage</a>, <a href="#agents">Claude agents in n8n</a></dd></div>
+      <div><dt>Databases</dt><dd>SQLite in <a href="#dorm-finder">Dorm &amp; Internship Finder</a>, Supabase in <a href="#quickbite">QuickBite</a>, PostgreSQL in <a href="#vantage">Vantage</a></dd></div>
+      <div><dt>Security monitoring</dt><dd>Wazuh in <a href="#siem-companion">SIEM Companion</a>, MITRE ATT&amp;CK in <a href="#soc-drill">SOC Drill</a></dd></div>
+      <div><dt>AI tools</dt><dd>I build with Claude as an assistant. I also wrote <a href="#agents">workflows</a> that check its output and wait for a person.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<footer class="band end" id="contact">
+  <div class="wrap">
+    <h2>Talk to me on GitHub</h2>
+    <p class="lead">For a question or a bug, open an issue on the project it is about.</p>
+    <p class="links"><a class="btn" href="https://github.com/asoraledecnal">github.com/asoraledecnal</a></p>
+    <p class="small">Dorm and company data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. SOC Drill and SIEM Companion are independent projects, not made or endorsed by Wazuh, Inc. or The MITRE Corporation.</p>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
